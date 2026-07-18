@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width, initial-scale=1.0'/>
+    <title>Eternal Love | Premium</title>
+    <link rel='stylesheet' href='style.css'/>
+    <link href='https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap' rel='stylesheet'>
+</head>
+<body>
+
+    <!-- Floating Hearts -->
+    <div class='hearts'></div>
+
+    <!-- Navbar -->
+    <nav class='navbar'>
+        <div class='logo'>❤️ Eternal Love</div>
+        <ul>
+            <li><a href='#home'>Home</a></li>
+            <li><a href='#story'>Our Story</a></li>
+            <li><a href='#gallery'>Gallery</a></li>
+            <li><a href='#letter'>Letter</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section class='hero' id='home'>
+        <div class='hero-content glass'>
+            <h1 class='main-title'>Dakshita</h1>
+            <p class='subtitle' id='typing'></p>
+
+            <div class='love-timer'>
+                <div class='time-box'>
+                    <span id='days'>000</span>
+                    <small>Days</small>
+                </div>
+                <div class='time-box'>
+                    <span id='hours'>00</span>
+                    <small>Hours</small>
+                </div>
+                <div class='time-box'>
+                    <span id='minutes'>00</span>
+                    <small>Minutes</small>
+                </div>
+                <div class='time-box'>
+                    <span id='seconds'>00</span>
+                    <small>Seconds</small>
+                </div>
+            </div>
+
+            <div class='hero-buttons'>
+                <button class='btn primary' onclick='showSurprise()'>Open My Heart 💖</button>
+                <button class='btn secondary' onclick='toggleMusic()'>🎵 Music</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class='section' id='story'>
+        <div class='container'>
+            <h2>Our Story ✨</h2>
+
+            <div class='story-grid'>
+                <div class='story-card glass'>
+                    <div class='icon'>🌸</div>
+                    <h3>First Meeting</h3>
+                    <p>The moment our eyes met, the world paused for a second. That tiny moment became the beginning of our forever story.</p>
+                </div>
+
+                <div class='story-card glass'>
+                    <div class='icon'>💬</div>
+                    <h3>Endless Conversations</h3>
+                    <p>Hours felt like minutes when we talked. Every message, every call, every laugh became a memory stitched into my heart.</p>
+                </div>
+
+                <div class='story-card glass'>
+                    <div class='icon'>💍</div>
+                    <h3>Forever Promise</h3>
+                    <p>No matter the distance, time, or circumstances, my heart chooses you every single day, again and again.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class='section dark' id='gallery'>
+        <div class='container'>
+            <h2>Memories Gallery 📸</h2>
+
+            <div class='gallery-grid'>
+                <div class='gallery-item'>
+                    <img src='images/dakshita.jpeg' alt='memory'>
+                    <div class='overlay'>Our Smile</div>
+                </div>
+                <div class='gallery-item'>
+                    <img src='images/together.png' alt='memory'>
+                    <div class='overlay'>Together</div>
+                </div>
+
+                <div class='gallery-item'>
+                    <img src='images/dakshita2.jpeg' alt='memory'>
+                    <div class='overlay'>Forever</div>
+                </div>
+
+                <div class='gallery-item'>
+                    <img src='images/dakshita3.jpeg' alt='memory'>
+                    <div class='overlay'>My World</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Letter -->
+    <section class='section' id='letter'>
+        <div class='container'>
+            <div class='letter-card glass'>
+                <h2>💌 A Letter For You</h2>
+
+                <div class='letter-content'>
+                    <p>My Love,</p>
+
+                    <p>Sometimes I wonder how a single person can become the reason behind so many smiles. You are my peace after a chaotic day, my favorite notification, my safest place, and the most beautiful chapter of my life.</p>
+
+                    <p>I don't promise a perfect journey, but I promise a hand that will never let go, a heart that will always choose you, and a love that will keep growing with every sunrise.</p>
+
+                    <p>Thank you for existing in my universe. Thank you for being my forever.</p>
+
+                    <p class='signature'>Forever Yours ❤️</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reasons -->
+    <section class='section dark'>
+        <div class='container'>
+            <h2>100 Reasons I Love You 🌹</h2>
+
+            <div class='reasons-grid' id='reasonsGrid'></div>
+        </div>
+    </section>
+
+    <!-- Surprise Modal -->
+    <div class='modal' id='surpriseModal'>
+        <div class='modal-content glass'>
+            <span class='close' onclick='closeModal()'>&times;</span>
+            <h2>💖 Surprise 💖</h2>
+            <p>You are not just someone I love. You are the person who makes my world brighter, softer, and infinitely more beautiful.</p>
+            <div class='big-heart'>❤️</div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with infinite love ❤️ by Anubhav</p>
+        <p>Every heartbeat whispers your name ✨</p>
+    </footer>
+
+    <!-- Hidden Audio -->
+    <audio id='bgMusic' loop>
+        <source src='your-song.mp3' type='audio/mpeg'>
+    </audio>
+
+    <script src='script.js'></script>
+</body>
+</html>
